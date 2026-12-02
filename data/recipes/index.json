@@ -1,6 +1,46 @@
 {
-  "count": 48,
+  "count": 49,
   "recipes": [
+    {
+      "slug": "pasta-rosa-cotto",
+      "added": "2026-12-02",
+      "title": {
+        "it": "Pasta rosa con cotto"
+      },
+      "summary": {
+        "it": "Penne in un sugo di pelati e basilico reso cremoso dal formaggio spalmabile light, con cubetti di prosciutto cotto arrostiti in padella."
+      },
+      "image": "assets/img/recipes/pasta-rosa-cotto.jpg",
+      "imageFocus": null,
+      "tags": [
+        "salato",
+        "primi",
+        "pasta",
+        "padella",
+        "cena",
+        "proteico"
+      ],
+      "method": "padella",
+      "difficulty": "molto-facile",
+      "cost": "economico",
+      "time": {
+        "prep": 5,
+        "cook": 20
+      },
+      "yield": {
+        "count": 1,
+        "label": {
+          "it": "porzione",
+          "en": "serving"
+        }
+      },
+      "kcalPerServing": 680,
+      "coverage": 0.57,
+      "search": {
+        "it": "Pasta rosa con cotto · Penne in un sugo di pelati e basilico reso cremoso dal formaggio spalmabile light, con cubetti di prosciutto cotto arrostiti in padella. · pasta secca (penne) pasta di semola secca · pomodori pelati · basilico fresco basilico · prosciutto cotto a cubetti prosciutto cotto · formaggio spalmabile light · sale fino · pepe nero macinato · Il sugo · Il cotto · La crema · La pasta",
+        "en": "Pasta rosa con cotto · Penne in un sugo di pelati e basilico reso cremoso dal formaggio spalmabile light, con cubetti di prosciutto cotto arrostiti in padella. · pasta secca (penne) dried semolina pasta · peeled tomatoes · basilico fresco basil · prosciutto cotto a cubetti cooked ham · light cream cheese · fine salt · ground black pepper · Il sugo · Il cotto · La crema · La pasta"
+      }
+    },
     {
       "slug": "bastoncini-patate-friggitrice",
       "added": "2026-11-23",
