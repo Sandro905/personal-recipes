@@ -46,7 +46,7 @@
           }
         },
         {
-          "food": "prosciutto-cotto",
+          "food": "prosciutto-cotto-cubetti",
           "qty": 100,
           "unit": "g",
           "label": {
@@ -100,7 +100,7 @@
         "it": "Il prosciutto"
       },
       "text": {
-        "it": "Unisci {{prosciutto-cotto}} a cubetti e fallo rosolare leggermente."
+        "it": "Unisci {{prosciutto-cotto-cubetti}} a cubetti e fallo rosolare leggermente."
       },
       "timer": 120
     },

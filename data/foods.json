@@ -1978,6 +1978,26 @@
         "db": "manual"
       }
     },
+    "prosciutto-cotto-cubetti": {
+      "name": {
+        "it": "prosciutto cotto a cubetti",
+        "en": "diced cooked ham"
+      },
+      "category": "salumi",
+      "per100g": {
+        "kcal": 123,
+        "protein": 18,
+        "carbs": 1.5,
+        "fat": 5,
+        "fiber": 0,
+        "sugars": 1.3,
+        "salt": 2.3
+      },
+      "source": {
+        "db": "etichetta",
+        "note": "valori dall'etichetta del prodotto (grassi saturi 1,4 g)"
+      }
+    },
     "prosciutto-crudo": {
       "name": {
         "it": "prosciutto crudo",

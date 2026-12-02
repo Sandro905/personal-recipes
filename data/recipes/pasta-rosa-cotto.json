@@ -55,7 +55,7 @@
           }
         },
         {
-          "food": "prosciutto-cotto",
+          "food": "prosciutto-cotto-cubetti",
           "qty": 100,
           "unit": "g",
           "label": {
@@ -93,7 +93,7 @@
         "it": "Il cotto"
       },
       "text": {
-        "it": "Intanto rosola {{prosciutto-cotto}} in una padella antiaderente, senza grassi, finché i cubetti sono ben arrostiti."
+        "it": "Intanto rosola {{prosciutto-cotto-cubetti}} in una padella antiaderente, senza grassi, finché i cubetti sono ben arrostiti."
       }
     },
     {
