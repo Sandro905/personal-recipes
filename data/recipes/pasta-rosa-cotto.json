@@ -1,0 +1,134 @@
+{
+  "slug": "pasta-rosa-cotto",
+  "added": "2026-12-02",
+  "title": {
+    "it": "Pasta rosa con cotto"
+  },
+  "summary": {
+    "it": "Penne in un sugo di pelati e basilico reso cremoso dal formaggio spalmabile light, con cubetti di prosciutto cotto arrostiti in padella."
+  },
+  "image": "assets/img/recipes/pasta-rosa-cotto.jpg",
+  "yield": {
+    "count": 1,
+    "label": {
+      "it": "porzione",
+      "en": "serving"
+    }
+  },
+  "time": {
+    "prep": 5,
+    "cook": 20
+  },
+  "difficulty": "molto-facile",
+  "cost": "economico",
+  "method": "padella",
+  "tags": [
+    "salato",
+    "primi",
+    "pasta",
+    "padella",
+    "cena",
+    "proteico"
+  ],
+  "ingredients": [
+    {
+      "section": null,
+      "items": [
+        {
+          "food": "pasta-secca",
+          "qty": 100,
+          "unit": "g",
+          "label": {
+            "it": "pasta secca (penne)"
+          }
+        },
+        {
+          "food": "pomodori-pelati",
+          "qty": 200,
+          "unit": "g"
+        },
+        {
+          "food": "basilico",
+          "unit": "qb",
+          "label": {
+            "it": "basilico fresco"
+          }
+        },
+        {
+          "food": "prosciutto-cotto",
+          "qty": 100,
+          "unit": "g",
+          "label": {
+            "it": "prosciutto cotto a cubetti"
+          }
+        },
+        {
+          "food": "philadelphia-light",
+          "qty": 40,
+          "unit": "g"
+        },
+        {
+          "food": "sale",
+          "unit": "qb"
+        },
+        {
+          "food": "pepe-nero",
+          "unit": "qb"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "it": "Il sugo"
+      },
+      "text": {
+        "it": "Frulla {{pomodori-pelati}} con {{basilico}} nel minipimer, aggiusta di {{sale}} e {{pepe-nero}} e metti sul fuoco. Lascia cuocere 15-20 minuti, finché si addensa."
+      },
+      "timer": 1200
+    },
+    {
+      "title": {
+        "it": "Il cotto"
+      },
+      "text": {
+        "it": "Intanto rosola {{prosciutto-cotto}} in una padella antiaderente, senza grassi, finché i cubetti sono ben arrostiti."
+      }
+    },
+    {
+      "title": {
+        "it": "La crema"
+      },
+      "text": {
+        "it": "Spegni il fuoco sotto la padella del cotto, aggiungi {{philadelphia-light}} e gira finché non si è sciolto del tutto. Versa il sugo nella padella e amalgama bene: diventa una salsa rosa."
+      }
+    },
+    {
+      "title": {
+        "it": "La pasta"
+      },
+      "text": {
+        "it": "Nel frattempo cuoci {{pasta-secca}} in acqua salata, scolala al dente e versala nella padella. Amalgama bene e completa con una macinata di pepe."
+      }
+    }
+  ],
+  "notes": [
+    {
+      "title": {
+        "it": "Fuoco spento"
+      },
+      "text": {
+        "it": "Il formaggio spalmabile va sciolto a fuoco spento: sul fuoco vivo tende a separarsi e a fare grumi invece di diventare crema."
+      }
+    },
+    {
+      "title": {
+        "it": "Sale"
+      },
+      "text": {
+        "it": "Il prosciutto cotto è già sapido: sala il sugo con moderazione e assaggia alla fine."
+      }
+    }
+  ]
+}
