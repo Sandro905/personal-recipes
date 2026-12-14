@@ -1,7 +1,7 @@
 // GENERATO da scripts/build-sw.mjs — non modificarlo a mano.
 // Sorgente: scripts/sw-runtime.js · rigenera con `npm run build`.
 
-const VERSION = 'fbd88ffadd';
+const VERSION = '5b72100a0f';
 const CODICE = 'dfa0223768';
 
 // Guscio: HTML, stile, codice, font, icone e dati. ~681 KB,
@@ -84,12 +84,13 @@ const SHELL = [
   './data/recipes/wrap-pollo-speziato.json'
 ];
 
-// Foto: ~10.7 MB. Stanno in una cache a parte che sopravvive
+// Foto: ~10.9 MB. Stanno in una cache a parte che sopravvive
 // agli aggiornamenti; l'impronta dice quali sono davvero cambiate.
 const MEDIA = {
   './assets/img/recipes/alette-pollo-forno-patate.jpg': '586e1eb542785521',
   './assets/img/recipes/bastoncini-patate-friggitrice.jpg': '27b8cc3c0ba6ed0f',
   './assets/img/recipes/bistecca-patate-forno.jpg': 'd9df1a2850754899',
+  './assets/img/recipes/bocconcini-pollo-carta-riso-friggitrice.jpg': '312ab45733f697dd',
   './assets/img/recipes/calzoni-proteici-yogurt-cotto.jpg': '7c583683b5384370',
   './assets/img/recipes/carbonara-semplificata.jpg': 'e94ffc84c285d9a4',
   './assets/img/recipes/cosce-pollo-croccanti-friggitrice.jpg': 'b7f121df82e665cf',
