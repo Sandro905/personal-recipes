@@ -1,10 +1,10 @@
 // GENERATO da scripts/build-sw.mjs — non modificarlo a mano.
 // Sorgente: scripts/sw-runtime.js · rigenera con `npm run build`.
 
-const VERSION = '0c78883a14';
+const VERSION = 'fbd88ffadd';
 const CODICE = 'dfa0223768';
 
-// Guscio: HTML, stile, codice, font, icone e dati. ~669 KB,
+// Guscio: HTML, stile, codice, font, icone e dati. ~681 KB,
 // salvato tutto insieme all'installazione. Se manca un pezzo l'installazione
 // fallisce e resta attiva la versione precedente: mai una copia a metà.
 const SHELL = [
@@ -34,6 +34,7 @@ const SHELL = [
   './data/recipes/alette-pollo-forno-patate.json',
   './data/recipes/bastoncini-patate-friggitrice.json',
   './data/recipes/bistecca-patate-forno.json',
+  './data/recipes/bocconcini-pollo-carta-riso-friggitrice.json',
   './data/recipes/calzoni-proteici-yogurt-cotto.json',
   './data/recipes/carbonara-semplificata.json',
   './data/recipes/cosce-pollo-croccanti-friggitrice.json',

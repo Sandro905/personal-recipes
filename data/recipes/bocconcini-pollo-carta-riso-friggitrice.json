@@ -1,0 +1,220 @@
+{
+  "slug": "bocconcini-pollo-carta-riso-friggitrice",
+  "added": "2026-12-14",
+  "title": {
+    "it": "Bocconcini di pollo in carta di riso, in friggitrice ad aria"
+  },
+  "summary": {
+    "it": "Pollo macinato insaporito con aglio, zenzero, cipollotto, soia e olio di sesamo, arrotolato in un foglio di carta di riso e tagliato a bocconcini con le forbici. In friggitrice ad aria diventano dorati e croccanti fuori e succosi dentro. Si servono caldi con maionese piccante."
+  },
+  "yield": {
+    "count": 4,
+    "label": {
+      "it": "porzioni",
+      "en": "servings"
+    }
+  },
+  "time": {
+    "prep": 20,
+    "cook": 12
+  },
+  "difficulty": "facile",
+  "cost": "economico",
+  "method": "friggitrice-ad-aria",
+  "tags": [
+    "salato",
+    "secondi",
+    "antipasti",
+    "pollo",
+    "carne",
+    "friggitrice-ad-aria",
+    "finger-food",
+    "proteico",
+    "pranzo",
+    "cena"
+  ],
+  "ingredients": [
+    {
+      "section": {
+        "it": "Per il ripieno di pollo"
+      },
+      "items": [
+        {
+          "food": "pollo-macinato",
+          "qty": 450,
+          "unit": "g"
+        },
+        {
+          "food": "uova",
+          "qty": 1,
+          "unit": "pz",
+          "label": {
+            "it": "uovo grande"
+          }
+        },
+        {
+          "food": "aglio",
+          "qty": 4,
+          "unit": "spicchio",
+          "label": {
+            "it": "aglio, tritato"
+          }
+        },
+        {
+          "food": "zenzero-fresco",
+          "qty": 1,
+          "unit": "cucchiaino",
+          "label": {
+            "it": "zenzero fresco, grattugiato"
+          }
+        },
+        {
+          "food": "cipollotto",
+          "qty": 2,
+          "unit": "pz",
+          "label": {
+            "it": "cipollotti, tritati"
+          }
+        },
+        {
+          "food": "olio-sesamo",
+          "qty": 1,
+          "unit": "cucchiaino"
+        },
+        {
+          "food": "salsa-soia",
+          "qty": 1,
+          "unit": "cucchiaio",
+          "label": {
+            "it": "salsa di soia chiara (light soy sauce)"
+          }
+        },
+        {
+          "food": "dado-pollo-granulare",
+          "qty": 2,
+          "unit": "cucchiaino",
+          "label": {
+            "it": "dado di pollo granulare (chicken powder)"
+          }
+        },
+        {
+          "food": "pepe-bianco",
+          "qty": 0.5,
+          "unit": "cucchiaino"
+        }
+      ]
+    },
+    {
+      "section": {
+        "it": "Per arrotolare e cuocere"
+      },
+      "items": [
+        {
+          "food": "carta-riso",
+          "qty": 3,
+          "unit": "pz",
+          "label": {
+            "it": "fogli di carta di riso"
+          },
+          "note": {
+            "it": "2 o 3, a seconda di quanto ripieno metti in ciascuno"
+          }
+        },
+        {
+          "food": "olio-evo-spray",
+          "unit": "qb",
+          "label": {
+            "it": "olio spray, meglio se di avocado"
+          }
+        }
+      ]
+    },
+    {
+      "section": {
+        "it": "Per la maionese piccante"
+      },
+      "items": [
+        {
+          "food": "maionese-kewpie",
+          "unit": "qb"
+        },
+        {
+          "food": "sriracha",
+          "unit": "qb",
+          "label": {
+            "it": "salsa sriracha, a piacere"
+          }
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "it": "Preparare il ripieno"
+      },
+      "text": {
+        "it": "In una ciotola capiente unisci {{pollo-macinato}}, {{uova}}, {{aglio}}, {{zenzero-fresco}}, {{cipollotto}}, {{olio-sesamo}}, {{salsa-soia}}, {{dado-pollo-granulare}} e {{pepe-bianco}}. Mescola finché è tutto ben amalgamato."
+      }
+    },
+    {
+      "title": {
+        "it": "Ammorbidire la carta di riso"
+      },
+      "text": {
+        "it": "Riempi un piatto fondo di acqua tiepida. Immergi velocemente un foglio di {{carta-riso}}, giusto il tempo che si ammorbidisca: se lo lasci troppo diventa molle e si strappa."
+      }
+    },
+    {
+      "title": {
+        "it": "Arrotolare"
+      },
+      "text": {
+        "it": "Stendi il foglio ammorbidito su un piano pulito. Distribuisci uno strato sottile di ripieno sulla metà inferiore e arrotola stretto, come un involtino primavera. Ripeti con gli altri fogli fino a finire il ripieno."
+      }
+    },
+    {
+      "title": {
+        "it": "Tagliare a bocconcini"
+      },
+      "text": {
+        "it": "Con le forbici da cucina taglia ogni rotolo in bocconcini. Disponili nel cestello della friggitrice ad aria senza sovrapporli."
+      }
+    },
+    {
+      "title": {
+        "it": "Cuocere"
+      },
+      "text": {
+        "it": "Spruzza leggermente i bocconcini con {{olio-evo-spray}}. Cuoci a 190 °C per 10-12 minuti, finché sono dorati e croccanti e il pollo al cuore arriva a 74 °C."
+      },
+      "timer": 720
+    },
+    {
+      "title": {
+        "it": "La maionese piccante"
+      },
+      "text": {
+        "it": "Mescola {{maionese-kewpie}} con {{sriracha}} quanto basta per il piccante che preferisci. Servi i bocconcini ben caldi, con la maionese per intingerli."
+      }
+    }
+  ],
+  "notes": [
+    {
+      "title": {
+        "it": "Strato sottile"
+      },
+      "text": {
+        "it": "Tieni il ripieno basso: così il pollo cuoce in fretta e la carta di riso diventa croccante prima che il centro sia asciutto."
+      }
+    },
+    {
+      "title": {
+        "it": "La maionese conta"
+      },
+      "text": {
+        "it": "La maionese Kewpie è a quanto basta e resta fuori dalle macro: ogni cucchiaio sono circa 100 kcal in più."
+      }
+    }
+  ]
+}
