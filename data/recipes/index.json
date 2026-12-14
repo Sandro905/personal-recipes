@@ -1,6 +1,50 @@
 {
-  "count": 49,
+  "count": 50,
   "recipes": [
+    {
+      "slug": "bocconcini-pollo-carta-riso-friggitrice",
+      "added": "2026-12-14",
+      "title": {
+        "it": "Bocconcini di pollo in carta di riso, in friggitrice ad aria"
+      },
+      "summary": {
+        "it": "Pollo macinato insaporito con aglio, zenzero, cipollotto, soia e olio di sesamo, arrotolato in un foglio di carta di riso e tagliato a bocconcini con le forbici. In friggitrice ad aria diventano dorati e croccanti fuori e succosi dentro. Si servono caldi con maionese piccante."
+      },
+      "image": "assets/img/recipes/bocconcini-pollo-carta-riso-friggitrice.jpg",
+      "imageFocus": "center 62%",
+      "tags": [
+        "salato",
+        "secondi",
+        "antipasti",
+        "pollo",
+        "carne",
+        "friggitrice-ad-aria",
+        "finger-food",
+        "proteico",
+        "pranzo",
+        "cena"
+      ],
+      "method": "friggitrice-ad-aria",
+      "difficulty": "facile",
+      "cost": "economico",
+      "time": {
+        "prep": 20,
+        "cook": 12
+      },
+      "yield": {
+        "count": 4,
+        "label": {
+          "it": "porzioni",
+          "en": "servings"
+        }
+      },
+      "kcalPerServing": 198,
+      "coverage": 0.77,
+      "search": {
+        "it": "Bocconcini di pollo in carta di riso, in friggitrice ad aria · Pollo macinato insaporito con aglio, zenzero, cipollotto, soia e olio di sesamo, arrotolato in un foglio di carta di riso e tagliato a bocconcini con le forbici. In friggitrice ad aria diventano dorati e croccanti fuori e succosi dentro. Si servono caldi con maionese piccante. · pollo macinato · uovo grande uova · aglio, tritato aglio · zenzero fresco, grattugiato zenzero fresco · cipollotti, tritati cipollotto · olio di sesamo · salsa di soia chiara (light soy sauce) salsa di soia · dado di pollo granulare (chicken powder) dado di pollo granulare · pepe bianco macinato · fogli di carta di riso carta di riso · olio spray, meglio se di avocado olio extravergine d'oliva spray · maionese Kewpie · salsa sriracha, a piacere salsa sriracha · Preparare il ripieno · Ammorbidire la carta di riso · Arrotolare · Tagliare a bocconcini · Cuocere · La maionese piccante",
+        "en": "Bocconcini di pollo in carta di riso, in friggitrice ad aria · Pollo macinato insaporito con aglio, zenzero, cipollotto, soia e olio di sesamo, arrotolato in un foglio di carta di riso e tagliato a bocconcini con le forbici. In friggitrice ad aria diventano dorati e croccanti fuori e succosi dentro. Si servono caldi con maionese piccante. · ground chicken · uovo grande eggs · aglio, tritato garlic · zenzero fresco, grattugiato fresh ginger · cipollotti, tritati spring onion · sesame oil · salsa di soia chiara (light soy sauce) soy sauce · dado di pollo granulare (chicken powder) chicken bouillon powder · ground white pepper · fogli di carta di riso rice paper · olio spray, meglio se di avocado extra virgin olive oil spray · Kewpie mayonnaise · salsa sriracha, a piacere sriracha · Preparare il ripieno · Ammorbidire la carta di riso · Arrotolare · Tagliare a bocconcini · Cuocere · La maionese piccante"
+      }
+    },
     {
       "slug": "pasta-rosa-cotto",
       "added": "2026-12-02",
