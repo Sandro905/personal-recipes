@@ -1,10 +1,10 @@
 // GENERATO da scripts/build-sw.mjs — non modificarlo a mano.
 // Sorgente: scripts/sw-runtime.js · rigenera con `npm run build`.
 
-const VERSION = '56da78acb7';
+const VERSION = '888246449e';
 const CODICE = 'dfa0223768';
 
-// Guscio: HTML, stile, codice, font, icone e dati. ~687 KB,
+// Guscio: HTML, stile, codice, font, icone e dati. ~688 KB,
 // salvato tutto insieme all'installazione. Se manca un pezzo l'installazione
 // fallisce e resta attiva la versione precedente: mai una copia a metà.
 const SHELL = [
@@ -145,6 +145,7 @@ const MEDIA = {
   './assets/img/recipes/salmone-forno-patate-peperoni.jpg': 'ea7443abf28a1fc1',
   './assets/img/recipes/spezzatino-manzo-patate.jpg': '15b61173413eb5f4',
   './assets/img/recipes/spezzatino-pollo-riso.jpg': 'b3df629f5a6573ff',
+  './assets/img/recipes/teglia-patate-schiacciate-uova-verdure.jpg': '1a53cf46cbb4d83c',
   './assets/img/recipes/tiramisu-light.jpg': 'd78b63e503a92d36',
   './assets/img/recipes/tortilla-cheeseburger-bacon.jpg': '1acfecc8237f7740',
   './assets/img/recipes/tortilla-frittata-cotto.jpg': 'c0556ca85b23ed2a',
