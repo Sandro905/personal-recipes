@@ -1,6 +1,46 @@
 {
-  "count": 50,
+  "count": 51,
   "recipes": [
+    {
+      "slug": "teglia-patate-schiacciate-uova-verdure",
+      "added": "2026-12-17",
+      "title": {
+        "it": "Teglia di patate schiacciate con uova e verdure"
+      },
+      "summary": {
+        "it": "Patate lessate e schiacciate a fare da base, sopra spinaci, peperone e pomodorini legati da uova e latte, e formaggio a gratinare. Una teglia sola, mezz'ora di forno."
+      },
+      "image": null,
+      "imageFocus": null,
+      "tags": [
+        "salato",
+        "forno",
+        "uova",
+        "pranzo",
+        "cena",
+        "svuota-frigo"
+      ],
+      "method": "forno",
+      "difficulty": "facile",
+      "cost": "economico",
+      "time": {
+        "prep": 10,
+        "cook": 50
+      },
+      "yield": {
+        "count": 3,
+        "label": {
+          "it": "porzioni",
+          "en": "servings"
+        }
+      },
+      "kcalPerServing": 381,
+      "coverage": 0.8,
+      "search": {
+        "it": "Teglia di patate schiacciate con uova e verdure · Patate lessate e schiacciate a fare da base, sopra spinaci, peperone e pomodorini legati da uova e latte, e formaggio a gratinare. Una teglia sola, mezz'ora di forno. · patate · spinaci (una manciata abbondante) spinaci · peperone giallo (½), a pezzetti peperone · pomodorini (una manciata), tagliati a metà pomodorini · uova · latte (½ tazza) latte parzialmente scremato · formaggio grattugiato (una manciata) mozzarella · olio extravergine d'oliva (un filo) olio extravergine d'oliva · sale fino · pepe nero macinato · Lessare le patate · Schiacciare · Condire · Le verdure · Uova e latte · In forno",
+        "en": "Teglia di patate schiacciate con uova e verdure · Patate lessate e schiacciate a fare da base, sopra spinaci, peperone e pomodorini legati da uova e latte, e formaggio a gratinare. Una teglia sola, mezz'ora di forno. · potatoes · spinaci (una manciata abbondante) spinach · peperone giallo (½), a pezzetti bell pepper · pomodorini (una manciata), tagliati a metà cherry tomatoes · eggs · latte (½ tazza) semi-skimmed milk · formaggio grattugiato (una manciata) mozzarella · olio extravergine d'oliva (un filo) extra virgin olive oil · fine salt · ground black pepper · Lessare le patate · Schiacciare · Condire · Le verdure · Uova e latte · In forno"
+      }
+    },
     {
       "slug": "bocconcini-pollo-carta-riso-friggitrice",
       "added": "2026-12-14",
