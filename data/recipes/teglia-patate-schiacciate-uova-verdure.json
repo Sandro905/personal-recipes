@@ -1,0 +1,184 @@
+{
+  "slug": "teglia-patate-schiacciate-uova-verdure",
+  "added": "2026-12-17",
+  "title": {
+    "it": "Teglia di patate schiacciate con uova e verdure"
+  },
+  "summary": {
+    "it": "Patate lessate e schiacciate a fare da base, sopra spinaci, peperone e pomodorini legati da uova e latte, e formaggio a gratinare. Una teglia sola, mezz'ora di forno."
+  },
+  "image": "assets/img/recipes/teglia-patate-schiacciate-uova-verdure.jpg",
+  "imageFocus": "center 40%",
+  "yield": {
+    "count": 3,
+    "label": {
+      "it": "porzioni",
+      "en": "servings"
+    }
+  },
+  "time": {
+    "prep": 10,
+    "cook": 50
+  },
+  "difficulty": "facile",
+  "cost": "economico",
+  "method": "forno",
+  "tags": [
+    "salato",
+    "forno",
+    "uova",
+    "pranzo",
+    "cena",
+    "svuota-frigo"
+  ],
+  "source": {
+    "name": "YouTube Shorts",
+    "url": "https://youtube.com/shorts/c3AtTv2x9GI"
+  },
+  "ingredients": [
+    {
+      "section": null,
+      "items": [
+        {
+          "food": "patate",
+          "qty": 5,
+          "unit": "pz"
+        },
+        {
+          "food": "spinaci",
+          "qty": 60,
+          "unit": "g",
+          "label": {
+            "it": "spinaci (una manciata abbondante)"
+          }
+        },
+        {
+          "food": "peperone",
+          "qty": 90,
+          "unit": "g",
+          "label": {
+            "it": "peperone giallo (½), a pezzetti"
+          }
+        },
+        {
+          "food": "pomodorini",
+          "qty": 100,
+          "unit": "g",
+          "label": {
+            "it": "pomodorini (una manciata), tagliati a metà"
+          }
+        },
+        {
+          "food": "uova",
+          "qty": 3,
+          "unit": "pz"
+        },
+        {
+          "food": "latte-parz-scremato",
+          "qty": 120,
+          "unit": "ml",
+          "label": {
+            "it": "latte (½ tazza)"
+          }
+        },
+        {
+          "food": "mozzarella",
+          "qty": 50,
+          "unit": "g",
+          "label": {
+            "it": "formaggio grattugiato (una manciata)"
+          },
+          "note": {
+            "it": "mozzarella per pizza, cheddar o quello che hai"
+          }
+        },
+        {
+          "food": "olio-oliva-evo",
+          "qty": 10,
+          "unit": "g",
+          "label": {
+            "it": "olio extravergine d'oliva (un filo)"
+          }
+        },
+        {
+          "food": "sale",
+          "unit": "qb"
+        },
+        {
+          "food": "pepe-nero",
+          "unit": "qb"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "it": "Lessare le patate"
+      },
+      "text": {
+        "it": "Accendi il forno a **200 °C**. Lessa {{patate}} intere con la buccia in acqua salata finché la forchetta entra senza resistenza, 20-25 minuti."
+      },
+      "timer": 1320
+    },
+    {
+      "title": {
+        "it": "Schiacciare"
+      },
+      "text": {
+        "it": "Disponi le patate in una teglia da circa 23 cm e schiacciale con il fondo di un bicchiere o con una forchetta, fino a coprire tutto il fondo."
+      }
+    },
+    {
+      "title": {
+        "it": "Condire"
+      },
+      "text": {
+        "it": "Versa sopra {{olio-oliva-evo}} e condisci con sale e pepe."
+      }
+    },
+    {
+      "title": {
+        "it": "Le verdure"
+      },
+      "text": {
+        "it": "Distribuisci sulle patate {{spinaci}}, {{peperone}} e {{pomodorini}}."
+      }
+    },
+    {
+      "title": {
+        "it": "Uova e latte"
+      },
+      "text": {
+        "it": "Sbatti {{uova}} con {{latte-parz-scremato}} e un pizzico di sale, poi versa il composto sulle verdure."
+      }
+    },
+    {
+      "title": {
+        "it": "In forno"
+      },
+      "text": {
+        "it": "Copri con {{mozzarella}} e cuoci 25-30 minuti, finché le uova sono rapprese al centro e il formaggio è dorato."
+      },
+      "timer": 1620
+    }
+  ],
+  "notes": [
+    {
+      "title": {
+        "it": "Patate asciutte"
+      },
+      "text": {
+        "it": "Dopo averle scolate lasciale fumare un paio di minuti: meno acqua portano in teglia, più la base resta compatta e prende colore sul fondo."
+      }
+    },
+    {
+      "title": {
+        "it": "Se è cotta"
+      },
+      "text": {
+        "it": "Scuoti appena la teglia: se il centro non trema più, è pronta. Lasciala riposare 5 minuti prima di tagliarla, così le fette tengono."
+      }
+    }
+  ]
+}
