@@ -1,6 +1,50 @@
 {
-  "count": 51,
+  "count": 52,
   "recipes": [
+    {
+      "slug": "pollo-cipolle-cinese",
+      "added": "2026-12-20",
+      "title": {
+        "it": "Pollo saltato con cipolle alla cinese"
+      },
+      "summary": {
+        "it": "Bocconcini di pollo marinati con salsa di soia, salsa d'ostrica e amido, saltati a fuoco vivo e uniti a mezzo chilo di cipolle ammorbidite in padella. Tenero, lucido e dolce di cipolla."
+      },
+      "image": null,
+      "imageFocus": null,
+      "tags": [
+        "salato",
+        "secondi",
+        "pollo",
+        "carne",
+        "padella",
+        "senza-forno",
+        "pranzo",
+        "cena",
+        "proteico"
+      ],
+      "method": "padella",
+      "difficulty": "facile",
+      "cost": "economico",
+      "time": {
+        "prep": 15,
+        "rest": 20,
+        "cook": 15
+      },
+      "yield": {
+        "count": 4,
+        "label": {
+          "it": "persone",
+          "en": "people"
+        }
+      },
+      "kcalPerServing": 391,
+      "coverage": 1,
+      "search": {
+        "it": "Pollo saltato con cipolle alla cinese · Bocconcini di pollo marinati con salsa di soia, salsa d'ostrica e amido, saltati a fuoco vivo e uniti a mezzo chilo di cipolle ammorbidite in padella. Tenero, lucido e dolce di cipolla. · pollo a bocconcini (petto o sovracoscia disossata) petto di pollo · sale fino · pepe macinato pepe nero macinato · salsa di soia chiara salsa di soia · salsa di soia scura · salsa d'ostrica · amido di mais · olio di semi · cipolle, a spicchi cipolla · sale fino · olio di semi · Marinare il pollo · Le cipolle · Cuocere il pollo · Cuocere le cipolle · Unire",
+        "en": "Pollo saltato con cipolle alla cinese · Bocconcini di pollo marinati con salsa di soia, salsa d'ostrica e amido, saltati a fuoco vivo e uniti a mezzo chilo di cipolle ammorbidite in padella. Tenero, lucido e dolce di cipolla. · pollo a bocconcini (petto o sovracoscia disossata) chicken breast · fine salt · pepe macinato ground black pepper · salsa di soia chiara soy sauce · dark soy sauce · oyster sauce · cornstarch · seed oil · cipolle, a spicchi onion · fine salt · seed oil · Marinare il pollo · Le cipolle · Cuocere il pollo · Cuocere le cipolle · Unire"
+      }
+    },
     {
       "slug": "teglia-patate-schiacciate-uova-verdure",
       "added": "2026-12-17",

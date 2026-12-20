@@ -1,0 +1,198 @@
+{
+  "slug": "pollo-cipolle-cinese",
+  "added": "2026-12-20",
+  "title": {
+    "it": "Pollo saltato con cipolle alla cinese"
+  },
+  "summary": {
+    "it": "Bocconcini di pollo marinati con salsa di soia, salsa d'ostrica e amido, saltati a fuoco vivo e uniti a mezzo chilo di cipolle ammorbidite in padella. Tenero, lucido e dolce di cipolla."
+  },
+  "yield": {
+    "count": 4,
+    "label": {
+      "it": "persone",
+      "en": "people"
+    }
+  },
+  "time": {
+    "prep": 15,
+    "rest": 20,
+    "cook": 15
+  },
+  "difficulty": "facile",
+  "cost": "economico",
+  "method": "padella",
+  "tags": [
+    "salato",
+    "secondi",
+    "pollo",
+    "carne",
+    "padella",
+    "senza-forno",
+    "pranzo",
+    "cena",
+    "proteico"
+  ],
+  "source": {
+    "name": "Video su YouTube",
+    "url": "https://youtu.be/wH2dFQaRZuE"
+  },
+  "ingredients": [
+    {
+      "section": {
+        "it": "Per la marinatura"
+      },
+      "items": [
+        {
+          "food": "petto-pollo",
+          "qty": 500,
+          "unit": "g",
+          "label": {
+            "it": "pollo a bocconcini (petto o sovracoscia disossata)"
+          }
+        },
+        {
+          "food": "sale",
+          "qty": 0.25,
+          "unit": "cucchiaino"
+        },
+        {
+          "food": "pepe-nero",
+          "qty": 0.25,
+          "unit": "cucchiaino",
+          "label": {
+            "it": "pepe macinato"
+          }
+        },
+        {
+          "food": "salsa-soia",
+          "qty": 1,
+          "unit": "cucchiaio",
+          "label": {
+            "it": "salsa di soia chiara"
+          }
+        },
+        {
+          "food": "salsa-soia-scura",
+          "qty": 1,
+          "unit": "cucchiaio"
+        },
+        {
+          "food": "salsa-ostrica",
+          "qty": 1,
+          "unit": "cucchiaio"
+        },
+        {
+          "food": "amido-mais",
+          "qty": 1,
+          "unit": "cucchiaio"
+        },
+        {
+          "food": "olio-semi",
+          "qty": 1,
+          "unit": "cucchiaio"
+        }
+      ]
+    },
+    {
+      "section": {
+        "it": "Per la cottura"
+      },
+      "items": [
+        {
+          "food": "cipolla",
+          "qty": 500,
+          "unit": "g",
+          "label": {
+            "it": "cipolle, a spicchi"
+          }
+        },
+        {
+          "food": "sale",
+          "qty": 0.25,
+          "unit": "cucchiaino"
+        },
+        {
+          "food": "olio-semi",
+          "qty": 5,
+          "unit": "cucchiaio",
+          "note": {
+            "it": "un paio per il pollo, il resto per le cipolle"
+          }
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "it": "Marinare il pollo"
+      },
+      "text": {
+        "it": "Taglia il pollo a bocconcini o listarelle. In una ciotola mescola {{petto-pollo}} con {{sale}}, {{pepe-nero}}, {{salsa-soia}}, {{salsa-soia-scura}} e {{salsa-ostrica}}. Aggiungi {{amido-mais}}, mescola finché non resta asciutto, poi {{olio-semi}} per sigillare. Lascia riposare."
+      },
+      "timer": 1200
+    },
+    {
+      "title": {
+        "it": "Le cipolle"
+      },
+      "text": {
+        "it": "Intanto taglia {{cipolla}} a spicchi o falde spesse, separando gli strati."
+      }
+    },
+    {
+      "title": {
+        "it": "Cuocere il pollo"
+      },
+      "text": {
+        "it": "Scalda bene la padella (o il wok) con un paio di cucchiai dell'olio. Stendi il pollo in un solo strato, lascialo dorare un minuto senza toccarlo, poi saltalo finché è cotto. Toglilo e tienilo da parte."
+      },
+      "timer": 300
+    },
+    {
+      "title": {
+        "it": "Cuocere le cipolle"
+      },
+      "text": {
+        "it": "Nella stessa padella versa l'olio rimasto, aggiungi le cipolle e {{sale#2}}. Saltale a fuoco medio-alto finché si ammorbidiscono e iniziano a dorare ai bordi, restando ancora un po' croccanti."
+      },
+      "timer": 420
+    },
+    {
+      "title": {
+        "it": "Unire"
+      },
+      "text": {
+        "it": "Rimetti il pollo in padella con il suo fondo e salta tutto insieme a fuoco vivo per un minuto o due, finché la salsa lega e lucida. Servi subito, con riso bianco."
+      },
+      "timer": 90
+    }
+  ],
+  "notes": [
+    {
+      "title": {
+        "it": "Petto o sovracoscia"
+      },
+      "text": {
+        "it": "Con la **sovracoscia disossata** il pollo resta più succoso e perdona qualche secondo di troppo; con il petto è più magro, ma va tolto dal fuoco appena cotto. Le macro sono calcolate sul petto."
+      }
+    },
+    {
+      "title": {
+        "it": "Le due salse di soia"
+      },
+      "text": {
+        "it": "La **chiara** dà sapidità, la **scura** è più densa e meno salata e serve soprattutto a dare colore e una nota di caramello. Se hai solo quella classica usala per entrambe: il gusto regge, il colore sarà più chiaro."
+      }
+    },
+    {
+      "title": {
+        "it": "Padella rovente"
+      },
+      "text": {
+        "it": "Se la padella è troppo piena il pollo rilascia acqua e lessa invece di rosolare: meglio cuocerlo in due riprese."
+      }
+    }
+  ]
+}
