@@ -1,0 +1,215 @@
+{
+  "slug": "pizzette-fornaio-friggitrice",
+  "added": "2026-12-21",
+  "title": {
+    "it": "Pizzette del fornaio in friggitrice ad aria"
+  },
+  "summary": {
+    "it": "Impasto lievitato classico diviso in 8 panetti, stesi con le dita e cotti in friggitrice ad aria: 6 minuti con il pomodoro, 2 con la mozzarella. Soffici dentro, cotte sopra e sotto senza girarle."
+  },
+  "image": "assets/img/recipes/pizzette-fornaio-friggitrice.jpg",
+  "yield": {
+    "count": 8,
+    "label": {
+      "it": "pizzette",
+      "en": "mini pizzas"
+    }
+  },
+  "time": {
+    "prep": 20,
+    "rest": 240,
+    "cook": 32
+  },
+  "difficulty": "facile",
+  "cost": "economico",
+  "method": "friggitrice-ad-aria",
+  "tags": [
+    "salato",
+    "lievitati",
+    "friggitrice-ad-aria",
+    "senza-forno",
+    "finger-food",
+    "cena"
+  ],
+  "source": {
+    "name": "Le mille ricette di Vale",
+    "url": "https://youtube.com/shorts/SB1gCjZhfZM"
+  },
+  "ingredients": [
+    {
+      "section": {
+        "it": "Per l'impasto"
+      },
+      "items": [
+        {
+          "food": "farina-0",
+          "qty": 500,
+          "unit": "g"
+        },
+        {
+          "food": "acqua",
+          "qty": 300,
+          "unit": "ml",
+          "label": {
+            "it": "acqua a temperatura ambiente"
+          }
+        },
+        {
+          "food": "olio-oliva-evo",
+          "qty": 30,
+          "unit": "g"
+        },
+        {
+          "food": "sale",
+          "qty": 10,
+          "unit": "g"
+        },
+        {
+          "food": "lievito-birra-secco",
+          "qty": 4,
+          "unit": "g",
+          "note": {
+            "it": "oppure 10 g di lievito di birra fresco"
+          }
+        }
+      ]
+    },
+    {
+      "section": {
+        "it": "Per condire"
+      },
+      "items": [
+        {
+          "food": "passata-pomodoro",
+          "qty": 250,
+          "unit": "g",
+          "note": {
+            "it": "circa 2 cucchiai per pizzetta"
+          }
+        },
+        {
+          "food": "olio-oliva-evo",
+          "qty": 10,
+          "unit": "g",
+          "label": {
+            "it": "olio extravergine d'oliva, per il sugo"
+          }
+        },
+        {
+          "food": "sale",
+          "unit": "qb",
+          "label": {
+            "it": "sale, per il sugo"
+          }
+        },
+        {
+          "food": "mozzarella",
+          "qty": 250,
+          "unit": "g",
+          "label": {
+            "it": "mozzarella, ben sgocciolata"
+          },
+          "note": {
+            "it": "circa 30 g per pizzetta"
+          }
+        },
+        {
+          "food": "basilico",
+          "unit": "qb",
+          "label": {
+            "it": "basilico fresco, a piacere"
+          }
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": {
+        "it": "Impastare"
+      },
+      "text": {
+        "it": "In una ciotola versa {{farina-0}} e {{lievito-birra-secco}}, poi {{acqua}} poco alla volta. Unisci {{olio-oliva-evo}} e {{sale}}. Impasta nella ciotola, poi sul piano di lavoro per qualche minuto, finché l'impasto è liscio."
+      }
+    },
+    {
+      "title": {
+        "it": "Prima lievitazione"
+      },
+      "text": {
+        "it": "Rimetti l'impasto nella ciotola, copri con pellicola e lascia lievitare finché raddoppia: circa 3-4 ore."
+      },
+      "timer": 12600
+    },
+    {
+      "title": {
+        "it": "Formare i panetti"
+      },
+      "text": {
+        "it": "Riprendi l'impasto, dividilo in 8 parti uguali e forma dei panetti. Lasciali lievitare ancora mezz'ora, coperti."
+      },
+      "timer": 1800
+    },
+    {
+      "title": {
+        "it": "Il sugo"
+      },
+      "text": {
+        "it": "Mescola {{passata-pomodoro}} con {{olio-oliva-evo#2}} e {{sale#2}}."
+      }
+    },
+    {
+      "title": {
+        "it": "Preriscaldare"
+      },
+      "text": {
+        "it": "Preriscalda la friggitrice ad aria a 200 °C per 5 minuti."
+      },
+      "timer": 300
+    },
+    {
+      "title": {
+        "it": "Cuocere con il pomodoro"
+      },
+      "text": {
+        "it": "Stendi un panetto con le dita direttamente nel cestello, senza carta forno, e condiscilo con il sugo. Cuoci a 200 °C per circa 6 minuti. Se il cestello è abbastanza grande ne entrano due alla volta."
+      },
+      "timer": 360
+    },
+    {
+      "title": {
+        "it": "Aggiungere la mozzarella"
+      },
+      "text": {
+        "it": "Distribuisci {{mozzarella}} a pezzetti e cuoci altri 2 minuti, finché fila. Completa con {{basilico}} e ripeti con i panetti rimasti."
+      },
+      "timer": 120
+    }
+  ],
+  "notes": [
+    {
+      "title": {
+        "it": "Niente carta forno, niente giri"
+      },
+      "text": {
+        "it": "Senza carta forno l'aria calda passa anche sotto: le pizzette cuociono sopra e sotto anche con una sola resistenza, senza girarle. Sotto restano chiare, non bruciacchiate come in forno. Se le vuoi più dorate, cuoci prima 2 minuti il disco nudo, giralo, condiscilo e prosegui come sopra."
+      }
+    },
+    {
+      "title": {
+        "it": "In forno"
+      },
+      "text": {
+        "it": "Su teglia a **220 °C** per circa 15 minuti con il pomodoro, poi qualche minuto in più con la mozzarella per farla sciogliere."
+      }
+    },
+    {
+      "title": {
+        "it": "Le dosi del condimento"
+      },
+      "text": {
+        "it": "Passata e mozzarella vanno a occhio: le quantità indicate sono una stima per 8 pizzette e servono al calcolo delle macro."
+      }
+    }
+  ]
+}

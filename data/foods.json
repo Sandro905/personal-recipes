@@ -1737,6 +1737,29 @@
         "db": "manual"
       }
     },
+    "lievito-birra-secco": {
+      "name": {
+        "it": "lievito di birra secco",
+        "en": "active dry yeast"
+      },
+      "category": "lievitanti",
+      "per100g": {
+        "kcal": 325,
+        "protein": 40.4,
+        "carbs": 41.2,
+        "fat": 7.6,
+        "fiber": 26.9,
+        "sugars": 0,
+        "salt": 0.13
+      },
+      "units": {
+        "bustina": 7
+      },
+      "source": {
+        "db": "manual",
+        "note": "valore medio da tabelle di composizione (USDA, active dry yeast); 4 g secco ≈ 10 g fresco"
+      }
+    },
     "lievito-istantaneo-dolce": {
       "name": {
         "it": "lievito istantaneo per dolci",
@@ -2977,6 +3000,48 @@
       "source": {
         "db": "manual",
         "note": "valore medio da tabelle di composizione (USDA, salsa di soia classica)"
+      }
+    },
+    "salsa-soia-scura": {
+      "name": {
+        "it": "salsa di soia scura",
+        "en": "dark soy sauce"
+      },
+      "category": "condimenti",
+      "per100g": {
+        "kcal": 100,
+        "protein": 5.5,
+        "carbs": 19,
+        "fat": 0,
+        "fiber": 0,
+        "sugars": 12,
+        "salt": 13
+      },
+      "density": 1.2,
+      "source": {
+        "db": "manual",
+        "note": "valore medio da etichette (dark soy sauce, con melassa)"
+      }
+    },
+    "salsa-ostrica": {
+      "name": {
+        "it": "salsa d'ostrica",
+        "en": "oyster sauce"
+      },
+      "category": "condimenti",
+      "per100g": {
+        "kcal": 51,
+        "protein": 1.4,
+        "carbs": 10.9,
+        "fat": 0.3,
+        "fiber": 0.3,
+        "sugars": 0,
+        "salt": 6.8
+      },
+      "density": 1.25,
+      "source": {
+        "db": "manual",
+        "note": "valore medio da tabelle di composizione (USDA, oyster sauce)"
       }
     },
     "zenzero-fresco": {
