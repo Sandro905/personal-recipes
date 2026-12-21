@@ -1,7 +1,7 @@
 // GENERATO da scripts/build-sw.mjs — non modificarlo a mano.
 // Sorgente: scripts/sw-runtime.js · rigenera con `npm run build`.
 
-const VERSION = 'f9d8544484';
+const VERSION = '6383123493';
 const CODICE = 'dfa0223768';
 
 // Guscio: HTML, stile, codice, font, icone e dati. ~704 KB,
@@ -87,7 +87,7 @@ const SHELL = [
   './data/recipes/wrap-pollo-speziato.json'
 ];
 
-// Foto: ~11.1 MB. Stanno in una cache a parte che sopravvive
+// Foto: ~11.3 MB. Stanno in una cache a parte che sopravvive
 // agli aggiornamenti; l'impronta dice quali sono davvero cambiate.
 const MEDIA = {
   './assets/img/recipes/alette-pollo-forno-patate.jpg': '586e1eb542785521',
@@ -133,6 +133,7 @@ const MEDIA = {
   './assets/img/recipes/pizzette-padella-veloci.jpg': '90e8bc66045dd431',
   './assets/img/recipes/pizzette-yogurt-cotto.jpg': '9db27ced55396064',
   './assets/img/recipes/pollo-cacciatora-patate.jpg': 'b8894d645cb71205',
+  './assets/img/recipes/pollo-cipolle-cinese.jpg': '9f1a264131effdd5',
   './assets/img/recipes/polpette-pollo-forno.jpg': '64968459a9cf5ca9',
   './assets/img/recipes/polpette-tonno-patate-friggitrice-passaggi-1.jpg': '544294e4054cf294',
   './assets/img/recipes/polpette-tonno-patate-friggitrice-passaggi-2.jpg': 'e913469a1887eda1',
