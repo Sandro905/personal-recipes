@@ -1737,6 +1737,29 @@
         "db": "manual"
       }
     },
+    "lievito-birra-secco": {
+      "name": {
+        "it": "lievito di birra secco",
+        "en": "active dry yeast"
+      },
+      "category": "lievitanti",
+      "per100g": {
+        "kcal": 325,
+        "protein": 40.4,
+        "carbs": 41.2,
+        "fat": 7.6,
+        "fiber": 26.9,
+        "sugars": 0,
+        "salt": 0.13
+      },
+      "units": {
+        "bustina": 7
+      },
+      "source": {
+        "db": "manual",
+        "note": "valore medio da tabelle di composizione (USDA, active dry yeast); 4 g secco ≈ 10 g fresco"
+      }
+    },
     "lievito-istantaneo-dolce": {
       "name": {
         "it": "lievito istantaneo per dolci",

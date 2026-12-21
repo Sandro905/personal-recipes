@@ -1,10 +1,10 @@
 // GENERATO da scripts/build-sw.mjs — non modificarlo a mano.
 // Sorgente: scripts/sw-runtime.js · rigenera con `npm run build`.
 
-const VERSION = '6eeff8803b';
+const VERSION = 'f9d8544484';
 const CODICE = 'dfa0223768';
 
-// Guscio: HTML, stile, codice, font, icone e dati. ~696 KB,
+// Guscio: HTML, stile, codice, font, icone e dati. ~704 KB,
 // salvato tutto insieme all'installazione. Se manca un pezzo l'installazione
 // fallisce e resta attiva la versione precedente: mai una copia a metà.
 const SHELL = [
@@ -64,6 +64,7 @@ const SHELL = [
   './data/recipes/pasta-sugo-costine.json',
   './data/recipes/pasta-tonno-pomodorini.json',
   './data/recipes/pizza-tortilla-cotto.json',
+  './data/recipes/pizzette-fornaio-friggitrice.json',
   './data/recipes/pizzette-padella-veloci.json',
   './data/recipes/pizzette-yogurt-cotto.json',
   './data/recipes/pollo-cacciatora-patate.json',
@@ -86,7 +87,7 @@ const SHELL = [
   './data/recipes/wrap-pollo-speziato.json'
 ];
 
-// Foto: ~10.9 MB. Stanno in una cache a parte che sopravvive
+// Foto: ~11.1 MB. Stanno in una cache a parte che sopravvive
 // agli aggiornamenti; l'impronta dice quali sono davvero cambiate.
 const MEDIA = {
   './assets/img/recipes/alette-pollo-forno-patate.jpg': '586e1eb542785521',
@@ -123,6 +124,7 @@ const MEDIA = {
   './assets/img/recipes/pasta-sugo-costine.jpg': '14473c482ebe21c4',
   './assets/img/recipes/pasta-tonno-pomodorini.jpg': '8ca36a6a967e123d',
   './assets/img/recipes/pizza-tortilla-cotto.jpg': 'e721b71096de3917',
+  './assets/img/recipes/pizzette-fornaio-friggitrice.jpg': 'b9ede036250f4f63',
   './assets/img/recipes/pizzette-padella-veloci-passaggi-1.jpg': '231435aa818d6b5a',
   './assets/img/recipes/pizzette-padella-veloci-passaggi-2.jpg': '3dc1c5dd21416251',
   './assets/img/recipes/pizzette-padella-veloci-passaggi-3.jpg': '350c088ee4dbd7b5',

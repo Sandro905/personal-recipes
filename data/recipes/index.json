@@ -1,6 +1,47 @@
 {
-  "count": 52,
+  "count": 53,
   "recipes": [
+    {
+      "slug": "pizzette-fornaio-friggitrice",
+      "added": "2026-12-21",
+      "title": {
+        "it": "Pizzette del fornaio in friggitrice ad aria"
+      },
+      "summary": {
+        "it": "Impasto lievitato classico diviso in 8 panetti, stesi con le dita e cotti in friggitrice ad aria: 6 minuti con il pomodoro, 2 con la mozzarella. Soffici dentro, cotte sopra e sotto senza girarle."
+      },
+      "image": "assets/img/recipes/pizzette-fornaio-friggitrice.jpg",
+      "imageFocus": null,
+      "tags": [
+        "salato",
+        "lievitati",
+        "friggitrice-ad-aria",
+        "senza-forno",
+        "finger-food",
+        "cena"
+      ],
+      "method": "friggitrice-ad-aria",
+      "difficulty": "facile",
+      "cost": "economico",
+      "time": {
+        "prep": 20,
+        "rest": 240,
+        "cook": 32
+      },
+      "yield": {
+        "count": 8,
+        "label": {
+          "it": "pizzette",
+          "en": "mini pizzas"
+        }
+      },
+      "kcalPerServing": 348,
+      "coverage": 0.8,
+      "search": {
+        "it": "Pizzette del fornaio in friggitrice ad aria · Impasto lievitato classico diviso in 8 panetti, stesi con le dita e cotti in friggitrice ad aria: 6 minuti con il pomodoro, 2 con la mozzarella. Soffici dentro, cotte sopra e sotto senza girarle. · farina 0 · acqua a temperatura ambiente acqua · olio extravergine d'oliva · sale fino · lievito di birra secco · passata di pomodoro · olio extravergine d'oliva, per il sugo olio extravergine d'oliva · sale, per il sugo sale fino · mozzarella, ben sgocciolata mozzarella · basilico fresco, a piacere basilico · Impastare · Prima lievitazione · Formare i panetti · Il sugo · Preriscaldare · Cuocere con il pomodoro · Aggiungere la mozzarella",
+        "en": "Pizzette del fornaio in friggitrice ad aria · Impasto lievitato classico diviso in 8 panetti, stesi con le dita e cotti in friggitrice ad aria: 6 minuti con il pomodoro, 2 con la mozzarella. Soffici dentro, cotte sopra e sotto senza girarle. · type-0 wheat flour · acqua a temperatura ambiente water · extra virgin olive oil · fine salt · active dry yeast · tomato passata · olio extravergine d'oliva, per il sugo extra virgin olive oil · sale, per il sugo fine salt · mozzarella, ben sgocciolata mozzarella · basilico fresco, a piacere basil · Impastare · Prima lievitazione · Formare i panetti · Il sugo · Preriscaldare · Cuocere con il pomodoro · Aggiungere la mozzarella"
+      }
+    },
     {
       "slug": "pollo-cipolle-cinese",
       "added": "2026-12-20",
