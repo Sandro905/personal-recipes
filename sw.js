@@ -1,10 +1,10 @@
 // GENERATO da scripts/build-sw.mjs — non modificarlo a mano.
 // Sorgente: scripts/sw-runtime.js · rigenera con `npm run build`.
 
-const VERSION = '6383123493';
-const CODICE = 'dfa0223768';
+const VERSION = 'd86bb9131f';
+const CODICE = '9fdc408c5a';
 
-// Guscio: HTML, stile, codice, font, icone e dati. ~704 KB,
+// Guscio: HTML, stile, codice, font, icone e dati. ~699 KB,
 // salvato tutto insieme all'installazione. Se manca un pezzo l'installazione
 // fallisce e resta attiva la versione precedente: mai una copia a metà.
 const SHELL = [
@@ -87,7 +87,7 @@ const SHELL = [
   './data/recipes/wrap-pollo-speziato.json'
 ];
 
-// Foto: ~11.3 MB. Stanno in una cache a parte che sopravvive
+// Foto: ~9 MB. Stanno in una cache a parte che sopravvive
 // agli aggiornamenti; l'impronta dice quali sono davvero cambiate.
 const MEDIA = {
   './assets/img/recipes/alette-pollo-forno-patate.jpg': '586e1eb542785521',
@@ -96,17 +96,17 @@ const MEDIA = {
   './assets/img/recipes/bocconcini-pollo-carta-riso-friggitrice.jpg': '312ab45733f697dd',
   './assets/img/recipes/calzoni-proteici-yogurt-cotto.jpg': '7c583683b5384370',
   './assets/img/recipes/carbonara-semplificata.jpg': 'e94ffc84c285d9a4',
-  './assets/img/recipes/cosce-pollo-croccanti-friggitrice.jpg': 'b7f121df82e665cf',
-  './assets/img/recipes/crocchette-patate-friggitrice.jpg': '9ad36059452dbf2a',
+  './assets/img/recipes/cosce-pollo-croccanti-friggitrice.jpg': 'a92ab0705dabe647',
+  './assets/img/recipes/crocchette-patate-friggitrice.jpg': '21ff5efd81e3c793',
   './assets/img/recipes/focaccia-padella-prosciutto-passaggi-1.jpg': 'f2097e70303ec703',
   './assets/img/recipes/focaccia-padella-prosciutto-passaggi-2.jpg': '0e70e9fbdb8ea23b',
   './assets/img/recipes/focaccia-padella-prosciutto.jpg': 'bae95ccd2067706f',
   './assets/img/recipes/frittata-pane-pomodoro.jpg': '96b10453bc9d1451',
   './assets/img/recipes/fusi-pollo-forno-patate.jpg': 'e5933714e11fb092',
   './assets/img/recipes/gnocchi-ragu-manzo.jpg': '3fabdbae78c358f9',
-  './assets/img/recipes/gnocchi-salsiccia-funghi.jpg': 'e454ead686a41d0b',
+  './assets/img/recipes/gnocchi-salsiccia-funghi.jpg': '9c422dfb033f6108',
   './assets/img/recipes/gnocchi-sorrentina-friggitrice.jpg': 'b1cd809aaa49e9e8',
-  './assets/img/recipes/hot-pocket-manzo.jpg': '459710e4207265df',
+  './assets/img/recipes/hot-pocket-manzo.jpg': 'dea2050009d177b7',
   './assets/img/recipes/involtini-manzo-prosciutto.jpg': 'a8b86eb0c4efa10e',
   './assets/img/recipes/involtini-pollo-friggitrice.jpg': '902255353e08e75e',
   './assets/img/recipes/lasagna-ragu-manzo.jpg': '97338bc1c8462c64',
@@ -119,10 +119,10 @@ const MEDIA = {
   './assets/img/recipes/pasta-ragu-pollo.jpg': 'ffe84e11e4f1c49c',
   './assets/img/recipes/pasta-rosa-cotto.jpg': '20066e6d2d4796c3',
   './assets/img/recipes/pasta-salmone-affumicato.jpg': '517f24c6317e515c',
-  './assets/img/recipes/pasta-salsiccia-funghi.jpg': '498c4f9022733341',
+  './assets/img/recipes/pasta-salsiccia-funghi.jpg': '6442028cbd00076c',
   './assets/img/recipes/pasta-straccetti-manzo-funghi.jpg': 'fb5279c9a76cf042',
   './assets/img/recipes/pasta-sugo-costine.jpg': '14473c482ebe21c4',
-  './assets/img/recipes/pasta-tonno-pomodorini.jpg': '8ca36a6a967e123d',
+  './assets/img/recipes/pasta-tonno-pomodorini.jpg': '57eed287a79136f1',
   './assets/img/recipes/pizza-tortilla-cotto.jpg': 'e721b71096de3917',
   './assets/img/recipes/pizzette-fornaio-friggitrice.jpg': 'b9ede036250f4f63',
   './assets/img/recipes/pizzette-padella-veloci-passaggi-1.jpg': '231435aa818d6b5a',
@@ -135,20 +135,20 @@ const MEDIA = {
   './assets/img/recipes/pollo-cacciatora-patate.jpg': 'b8894d645cb71205',
   './assets/img/recipes/pollo-cipolle-cinese.jpg': '9f1a264131effdd5',
   './assets/img/recipes/polpette-pollo-forno.jpg': '64968459a9cf5ca9',
-  './assets/img/recipes/polpette-tonno-patate-friggitrice-passaggi-1.jpg': '544294e4054cf294',
+  './assets/img/recipes/polpette-tonno-patate-friggitrice-passaggi-1.jpg': '7524c7209bd128a6',
   './assets/img/recipes/polpette-tonno-patate-friggitrice-passaggi-2.jpg': 'e913469a1887eda1',
   './assets/img/recipes/polpette-tonno-patate-friggitrice-passaggi-3.jpg': '1aeada42cf3dda73',
-  './assets/img/recipes/polpette-tonno-patate-friggitrice.jpg': '0a64bba7e95b4681',
-  './assets/img/recipes/quesadillas-pigre-manzo.jpg': '885446affead134d',
+  './assets/img/recipes/polpette-tonno-patate-friggitrice.jpg': '7cfcd8a90f179a20',
+  './assets/img/recipes/quesadillas-pigre-manzo.jpg': '4cacbe0210211168',
   './assets/img/recipes/quesadillas-pizza-pollo-cotto.jpg': 'e48c4650e35d7b4c',
   './assets/img/recipes/riso-macinato-spinaci-una-pentola.jpg': '529851095618e779',
-  './assets/img/recipes/risotto-gamberetti-limone.jpg': '66e5951b40300680',
+  './assets/img/recipes/risotto-gamberetti-limone.jpg': '45f314386ec5b0c1',
   './assets/img/recipes/salmone-cartoccio-insalata.jpg': '04c744ac27efebaf',
   './assets/img/recipes/salmone-forno-patate-peperoni-passaggi-1.jpg': '31d45278048a2054',
   './assets/img/recipes/salmone-forno-patate-peperoni-passaggi-2.jpg': '15ff1e98cd376ef0',
-  './assets/img/recipes/salmone-forno-patate-peperoni.jpg': 'ea7443abf28a1fc1',
+  './assets/img/recipes/salmone-forno-patate-peperoni.jpg': '7eaf01d5f3e806ae',
   './assets/img/recipes/spezzatino-manzo-patate.jpg': '15b61173413eb5f4',
-  './assets/img/recipes/spezzatino-pollo-riso.jpg': 'b3df629f5a6573ff',
+  './assets/img/recipes/spezzatino-pollo-riso.jpg': 'b295ab6ce3c0ce3b',
   './assets/img/recipes/teglia-patate-schiacciate-uova-verdure.jpg': '1a53cf46cbb4d83c',
   './assets/img/recipes/tiramisu-light.jpg': 'd78b63e503a92d36',
   './assets/img/recipes/tortilla-cheeseburger-bacon.jpg': '1acfecc8237f7740',

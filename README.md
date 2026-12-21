@@ -126,9 +126,17 @@ quando cambi le porzioni. Se lo stesso alimento compare più volte tra gli ingre
 (es. olio nell'impasto e olio in padella), usa `{{olio-oliva-evo#2}}` per la seconda
 occorrenza. La validazione controlla che ogni segnaposto esista.
 
-**Unità ammesse:** `g` `hg` `kg` `mg` · `ml` `cl` `dl` `l` · `cucchiaio` `cucchiaino`
-`bicchiere` `tazza` · `pz` (usa `pieceWeight` dell'alimento) · `qb` (quanto basta, esclusa
-dalle macro) · le unità specifiche dell'alimento (`bustina`, `spicchio`, `foglia`, `cubetto`).
+**Unità ammesse:** `g` `hg` `kg` `mg` · `ml` `cl` `dl` `l` · `pz` (usa `pieceWeight`
+dell'alimento) · `qb` (quanto basta, esclusa dalle macro) · le unità specifiche
+dell'alimento (`bustina`, `spicchio`, `foglia`, `cubetto`).
+
+**Niente cucchiai, tazze o bicchieri.** Le quantità si scrivono in grammi, o in ml per i
+liquidi. Un cucchiaio cambia da casa a casa e un cucchiaino di sale pesa il doppio di uno
+di paprika, mentre i grammi sono quelli che la bilancia misura. La validazione rifiuta
+`cucchiaio`, `cucchiaino`, `tazza`, `tazzina` e `bicchiere` come unità, nelle `label` e
+nelle `note` degli ingredienti, e nei testi quando indicano una dose («½ cucchiaino di
+sale», «un cucchiaio d'acqua»). L'attrezzo va bene: «mescola con un cucchiaio» passa.
+Se ti scappa, l'errore suggerisce già i grammi equivalenti.
 
 **Il tono delle note.** Scrivile come consigli per chi cucina, non come changelog di
 un adattamento: niente «rispetto alla ricetta originale…», «qui è stato ridotto/sostituito…»
@@ -150,8 +158,22 @@ salta all'occhio subito. I percorsi vanno comunque scritti per esteso nel JSON (
 
 **Prima di committarle, ridimensionale.** Lato lungo **max 1600 px**, JPEG qualità 80. Una
 foto da telefono pesa 3-6 MB: messa così com'è finisce nella copia offline e ogni visitatore
-se la scarica. Tutte insieme le foto del sito stanno oggi in ~6 MB, ed è il grosso di quello
+se la scarica. Tutte insieme le foto del sito stanno oggi in ~9 MB, ed è il grosso di quello
 che il telefono salva.
+
+La validazione lo controlla e si ferma se una foto:
+
+- supera **1600 px** sul lato lungo o pesa più di **450 KB**;
+- non è un JPEG, non esiste o non ha il nome giusto (`<slug>.jpg`, `<slug>-passaggi-N.jpg`
+  nell'ordine della `gallery`);
+- sta in `assets/img/recipes/` ma nessuna ricetta la usa: finirebbe lo stesso nella copia
+  offline.
+
+Per sistemarne una al volo, con Pillow:
+
+```bash
+python3 -c "from PIL import Image, ImageOps; import sys; im = ImageOps.exif_transpose(Image.open(sys.argv[1])).convert('RGB'); im.thumbnail((1600, 1600)); im.save(sys.argv[1], quality=80, optimize=True, progressive=True)" assets/img/recipes/<slug>.jpg
+```
 
 `imageFocus` è un `object-position` CSS (`"center 45%"`) e serve solo quando il ritaglio
 orizzontale della scheda taglia male: se il piatto è centrato, lascialo stare.
@@ -269,6 +291,10 @@ jobs:
           git push
 ```
 
+Nel repo c'è anche `.github/workflows/check.yml`: a ogni pull request lancia la stessa
+`npm run build`, senza committare niente. Se la validazione trova un errore la PR resta
+rossa e si vede prima del merge, non dopo.
+
 **Netlify / Cloudflare Pages** — build command `npm run build`, publish directory `.`.
 
 Per tenerlo privato: repo privato + Cloudflare Access, oppure una cartella protetta da
@@ -321,14 +347,14 @@ capire a colpo d'occhio se quello che si sta guardando è l'ultimo.
 | cache | contenuto | vita |
 |---|---|---|
 | `ricette-guscio-<versione>` | HTML, CSS, JS, font, icone e i dati (~512 KB) | si rifà a ogni versione |
-| `ricette-foto` | le foto delle ricette (~6,4 MB) | sopravvive agli aggiornamenti |
+| `ricette-foto` | le foto delle ricette (~9 MB) | sopravvive agli aggiornamenti |
 | `ricette-stato` | l'impronta del codice attivo, poche decine di byte | sopravvive agli aggiornamenti |
 
 Il guscio si salva tutto insieme all'installazione: se manca un pezzo l'installazione
 fallisce e resta attiva la versione precedente, mai una copia a metà. Le foto pesano
 dieci volte tanto e cambiano di rado, perciò stanno a parte: a ogni aggiornamento si
 confrontano le impronte e si riscarica **solo** ciò che è cambiato davvero. Correggere
-una virgola in una ricetta costa qualche decina di KB, non 6 MB.
+una virgola in una ricetta costa qualche decina di KB, non 9 MB.
 
 Le foto non bloccano nulla: si scaricano in sottofondo a pagina caricata, così dopo la
 prima visita anche le ricette mai aperte hanno la loro immagine offline. Su connessione
