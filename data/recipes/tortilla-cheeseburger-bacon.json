@@ -114,8 +114,8 @@
         },
         {
           "food": "estratto-carne",
-          "qty": 1,
-          "unit": "cucchiaino",
+          "qty": 5.5,
+          "unit": "g",
           "label": {
             "it": "estratto di carne o dado"
           }

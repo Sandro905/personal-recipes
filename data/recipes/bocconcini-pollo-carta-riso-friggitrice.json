@@ -68,8 +68,8 @@
         },
         {
           "food": "zenzero-fresco",
-          "qty": 1,
-          "unit": "cucchiaino",
+          "qty": 2.5,
+          "unit": "g",
           "label": {
             "it": "zenzero fresco, grattugiato"
           }
@@ -84,29 +84,29 @@
         },
         {
           "food": "olio-sesamo",
-          "qty": 1,
-          "unit": "cucchiaino"
+          "qty": 4.5,
+          "unit": "g"
         },
         {
           "food": "salsa-soia",
-          "qty": 1,
-          "unit": "cucchiaio",
+          "qty": 17,
+          "unit": "g",
           "label": {
             "it": "salsa di soia chiara (light soy sauce)"
           }
         },
         {
           "food": "dado-pollo-granulare",
-          "qty": 2,
-          "unit": "cucchiaino",
+          "qty": 6,
+          "unit": "g",
           "label": {
             "it": "dado di pollo granulare (chicken powder)"
           }
         },
         {
           "food": "pepe-bianco",
-          "qty": 0.5,
-          "unit": "cucchiaino"
+          "qty": 1.5,
+          "unit": "g"
         }
       ]
     },
@@ -219,7 +219,7 @@
         "it": "La maionese conta"
       },
       "text": {
-        "it": "La maionese Kewpie è a quanto basta e resta fuori dalle macro: ogni cucchiaio sono circa 100 kcal in più."
+        "it": "La maionese Kewpie è a quanto basta e resta fuori dalle macro: ogni 15 g sono circa 100 kcal in più."
       }
     }
   ]

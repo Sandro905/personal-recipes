@@ -164,22 +164,6 @@
       "other": "pcs"
     },
     "qb": "to taste",
-    "cucchiaio": {
-      "one": "tbsp",
-      "other": "tbsp"
-    },
-    "cucchiaino": {
-      "one": "tsp",
-      "other": "tsp"
-    },
-    "bicchiere": {
-      "one": "glass",
-      "other": "glasses"
-    },
-    "tazza": {
-      "one": "cup",
-      "other": "cups"
-    },
     "bustina": {
       "one": "sachet",
       "other": "sachets"

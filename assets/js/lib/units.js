@@ -7,11 +7,20 @@ export const VOLUME_ML = {
   ml: 1,
   cl: 10,
   dl: 100,
-  l: 1000,
+  l: 1000
+};
+
+/**
+ * Misure casalinghe non ammesse nelle ricette: le quantità si scrivono in grammi
+ * (o in ml per i liquidi). Le usa scripts/validate.mjs per rifiutarle, con il
+ * valore in ml solo per suggerire la conversione.
+ */
+export const NON_METRIC_ML = {
   cucchiaino: 5,
   cucchiaio: 15,
   bicchiere: 200,
-  tazza: 240
+  tazza: 240,
+  tazzina: 50
 };
 
 /** Unità che non richiedono nessuna quantità numerica. */
@@ -61,7 +70,6 @@ export function roundQty(value, unit) {
   const abs = Math.abs(value);
   if (unit === 'kg' || unit === 'l') return Math.round(value * 100) / 100;
   if (!unit || unit === 'pz') return Math.round(value * 4) / 4; // mezzi e quarti
-  if (isVolume(unit) && VOLUME_ML[unit] <= 15) return Math.round(value * 4) / 4;
   if (abs >= 100) return Math.round(value / 5) * 5;
   if (abs >= 10) return Math.round(value);
   return Math.round(value * 10) / 10;

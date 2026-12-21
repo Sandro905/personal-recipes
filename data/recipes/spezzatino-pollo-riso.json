@@ -83,13 +83,13 @@
         },
         {
           "food": "paprika-affumicata",
-          "qty": 2,
-          "unit": "cucchiaino"
+          "qty": 4.5,
+          "unit": "g"
         },
         {
           "food": "paprika-dolce",
-          "qty": 2,
-          "unit": "cucchiaino"
+          "qty": 4.5,
+          "unit": "g"
         },
         {
           "food": "olio-oliva-evo",
@@ -187,7 +187,7 @@
         "it": "Riscaldare"
       },
       "text": {
-        "it": "Microonde 4-5 minuti a potenza media con un cucchiaio d'acqua, mescolando a metà. Il grana mettilo sopra dopo, sul piatto caldo."
+        "it": "Microonde 4-5 minuti a potenza media con 15 ml d'acqua, mescolando a metà. Il grana mettilo sopra dopo, sul piatto caldo."
       }
     },
     {

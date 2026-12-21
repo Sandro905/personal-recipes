@@ -55,21 +55,18 @@
         },
         {
           "food": "paprika-dolce",
-          "qty": 1,
-          "unit": "cucchiaino"
+          "qty": 2.5,
+          "unit": "g"
         },
         {
           "food": "aglio-polvere",
-          "qty": 0.5,
-          "unit": "cucchiaino"
+          "qty": 1,
+          "unit": "g"
         },
         {
           "food": "olio-oliva-evo",
           "qty": 10,
-          "unit": "g",
-          "label": {
-            "it": "olio extravergine d'oliva (1 cucchiaio)"
-          }
+          "unit": "g"
         },
         {
           "food": "sale",

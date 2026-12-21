@@ -57,13 +57,13 @@
         },
         {
           "food": "aglio-polvere",
-          "qty": 1,
-          "unit": "cucchiaino"
+          "qty": 2.5,
+          "unit": "g"
         },
         {
           "food": "origano",
-          "qty": 1,
-          "unit": "cucchiaino"
+          "qty": 1.5,
+          "unit": "g"
         },
         {
           "food": "sale",
@@ -125,7 +125,7 @@
         "it": "Il primo strato"
       },
       "text": {
-        "it": "Su una teglia con carta forno appoggia 4 dischi. Su ognuno: un cucchiaio di {{passata-pomodoro}}, una {{sottilette-light}} spezzata e metà del {{prosciutto-cotto}} diviso fra i quattro. Lascia un bordo pulito."
+        "it": "Su una teglia con carta forno appoggia 4 dischi. Su ognuno: circa 12 g di passata, una {{sottilette-light}} spezzata e metà del {{prosciutto-cotto}} diviso fra i quattro. Lascia un bordo pulito."
       }
     },
     {

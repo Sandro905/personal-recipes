@@ -75,15 +75,12 @@
         {
           "food": "olio-oliva-evo",
           "qty": 20,
-          "unit": "g",
-          "label": {
-            "it": "olio extravergine d'oliva (2 cucchiai)"
-          }
+          "unit": "g"
         },
         {
           "food": "paprika-affumicata",
-          "qty": 0.5,
-          "unit": "cucchiaino"
+          "qty": 1,
+          "unit": "g"
         },
         {
           "food": "riso-carnaroli",
@@ -137,7 +134,7 @@
         "it": "Il soffritto"
       },
       "text": {
-        "it": "Scalda {{olio-oliva-evo}} in una casseruola dal fondo spesso, con coperchio, a fuoco alto per 30 secondi. Unisci cipolla, carota e sedano con ½ cucchiaino di sale e fai appassire 2-3 minuti: quando la cipolla diventa traslucida aggiungi l'aglio e mescola."
+        "it": "Scalda {{olio-oliva-evo}} in una casseruola dal fondo spesso, con coperchio, a fuoco alto per 30 secondi. Unisci cipolla, carota e sedano con 3 g di sale e fai appassire 2-3 minuti: quando la cipolla diventa traslucida aggiungi l'aglio e mescola."
       },
       "timer": 180
     },
@@ -155,7 +152,7 @@
         "it": "Tostare il riso"
       },
       "text": {
-        "it": "Unisci {{paprika-affumicata}}, ¼ di cucchiaino di sale, una dozzina di macinate di pepe e {{riso-carnaroli}}. Lascialo sul fuoco un minuto, mescolando, per tostarlo leggermente."
+        "it": "Unisci {{paprika-affumicata}}, 1,5 g di sale, una dozzina di macinate di pepe e {{riso-carnaroli}}. Lascialo sul fuoco un minuto, mescolando, per tostarlo leggermente."
       },
       "timer": 60
     },
@@ -208,7 +205,7 @@
         "it": "Conservazione"
       },
       "text": {
-        "it": "Si conserva 2-3 giorni in frigo in un contenitore chiuso. Per scaldarlo aggiungi un cucchiaio d'acqua e copri, così il riso non si asciuga."
+        "it": "Si conserva 2-3 giorni in frigo in un contenitore chiuso. Per scaldarlo aggiungi 15 ml d'acqua e copri, così il riso non si asciuga."
       }
     }
   ]

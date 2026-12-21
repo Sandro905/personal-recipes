@@ -48,10 +48,7 @@
         {
           "food": "olio-oliva-evo",
           "qty": 10,
-          "unit": "g",
-          "label": {
-            "it": "olio extravergine d'oliva (2 cucchiaini)"
-          }
+          "unit": "g"
         },
         {
           "food": "basilico",
@@ -130,7 +127,7 @@
         "it": "Subito nel sugo"
       },
       "text": {
-        "it": "Ogni ripresa va direttamente in una ciotola larga con la maggior parte del sugo, mescolando piano con un cucchiaio. Non aspettare di averli lessati tutti: fermi nello scolapasta si incollano. Tieni da parte un paio di cucchiai di sugo."
+        "it": "Ogni ripresa va direttamente in una ciotola larga con la maggior parte del sugo, mescolando piano con un cucchiaio. Non aspettare di averli lessati tutti: fermi nello scolapasta si incollano. Tieni da parte circa 30 g di sugo."
       }
     },
     {

@@ -85,10 +85,7 @@
         {
           "food": "olio-oliva-evo",
           "qty": 10,
-          "unit": "g",
-          "label": {
-            "it": "olio extravergine d'oliva (1 cucchiaio)"
-          }
+          "unit": "g"
         },
         {
           "food": "sale",

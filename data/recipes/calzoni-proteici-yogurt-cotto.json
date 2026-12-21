@@ -56,18 +56,18 @@
         },
         {
           "food": "sale",
-          "qty": 1,
-          "unit": "cucchiaino"
+          "qty": 6,
+          "unit": "g"
         },
         {
           "food": "aglio-polvere",
-          "qty": 1,
-          "unit": "cucchiaino"
+          "qty": 2.5,
+          "unit": "g"
         },
         {
           "food": "origano",
-          "qty": 1.5,
-          "unit": "cucchiaino",
+          "qty": 2,
+          "unit": "g",
           "label": {
             "it": "mix di erbe italiane (o origano)"
           }
@@ -90,13 +90,13 @@
         },
         {
           "food": "origano",
-          "qty": 1,
-          "unit": "cucchiaino"
+          "qty": 1.5,
+          "unit": "g"
         },
         {
           "food": "aglio-polvere",
-          "qty": 0.5,
-          "unit": "cucchiaino"
+          "qty": 1,
+          "unit": "g"
         }
       ]
     },

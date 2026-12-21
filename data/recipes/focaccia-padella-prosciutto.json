@@ -35,7 +35,7 @@
         { "food": "farina-0", "qty": 440, "unit": "g" },
         { "food": "acqua", "qty": 250, "unit": "ml" },
         { "food": "olio-oliva-evo", "qty": 30, "unit": "g" },
-        { "food": "sale", "qty": 1, "unit": "cucchiaino" },
+        { "food": "sale", "qty": 6, "unit": "g" },
         { "food": "lievito-istantaneo-salato", "qty": 1, "unit": "bustina" }
       ]
     },
@@ -49,7 +49,7 @@
     {
       "section": { "it": "Per la padella" },
       "items": [
-        { "food": "olio-oliva-evo", "qty": 1, "unit": "cucchiaino", "label": { "it": "olio per ungere" } }
+        { "food": "olio-oliva-evo", "qty": 4.5, "unit": "g", "label": { "it": "olio per ungere" } }
       ]
     }
   ],
