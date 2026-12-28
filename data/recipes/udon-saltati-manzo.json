@@ -133,8 +133,8 @@
         },
         {
           "food": "zenzero-polvere",
-          "qty": 1,
-          "unit": "cucchiaino"
+          "qty": 2,
+          "unit": "g"
         },
         {
           "food": "funghi-champignon",
@@ -268,7 +268,7 @@
         "it": "Conservazione"
       },
       "text": {
-        "it": "Si conserva 2 giorni in frigo in un contenitore chiuso. Per scaldarlo, salta gli udon in padella con un cucchiaio d'acqua: nel microonde tendono a stringersi."
+        "it": "Si conserva 2 giorni in frigo in un contenitore chiuso. Per scaldarlo, salta gli udon in padella con 15 ml d'acqua: nel microonde tendono a stringersi."
       }
     }
   ]

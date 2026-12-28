@@ -21,8 +21,8 @@
         { "food": "patate", "qty": 800, "unit": "g", "label": { "it": "patate a pasta gialla" } },
         { "food": "tuorlo", "qty": 1, "unit": "pz" },
         { "food": "grana-padano", "qty": 60, "unit": "g", "label": { "it": "parmigiano grattugiato" } },
-        { "food": "prezzemolo", "qty": 2, "unit": "cucchiaio", "label": { "it": "prezzemolo tritato" } },
-        { "food": "sale", "qty": 1, "unit": "cucchiaino" },
+        { "food": "prezzemolo", "qty": 7.5, "unit": "g", "label": { "it": "prezzemolo tritato" } },
+        { "food": "sale", "qty": 6, "unit": "g" },
         { "food": "pepe-nero", "unit": "qb" }
       ]
     },
@@ -36,7 +36,7 @@
     {
       "section": { "it": "Per la cottura" },
       "items": [
-        { "food": "olio-oliva-evo", "qty": 1, "unit": "cucchiaio", "label": { "it": "olio extravergine d'oliva spray" } }
+        { "food": "olio-oliva-evo", "qty": 14, "unit": "g", "label": { "it": "olio extravergine d'oliva spray" } }
       ]
     }
   ],

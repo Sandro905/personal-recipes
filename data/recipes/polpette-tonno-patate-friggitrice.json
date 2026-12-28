@@ -41,10 +41,10 @@
         { "food": "tonno-sottolio", "qty": 180, "unit": "g" },
         { "food": "grana-padano", "qty": 80, "unit": "g" },
         { "food": "uova", "qty": 2, "unit": "pz", "label": { "it": "uova medie" } },
-        { "food": "pangrattato", "qty": 2, "unit": "cucchiaio" },
-        { "food": "prezzemolo", "qty": 2, "unit": "cucchiaio", "label": { "it": "prezzemolo tritato" } },
-        { "food": "sale", "qty": 1, "unit": "cucchiaino" },
-        { "food": "pepe-nero", "qty": 0.5, "unit": "cucchiaino" },
+        { "food": "pangrattato", "qty": 14, "unit": "g" },
+        { "food": "prezzemolo", "qty": 7.5, "unit": "g", "label": { "it": "prezzemolo tritato" } },
+        { "food": "sale", "qty": 6, "unit": "g" },
+        { "food": "pepe-nero", "qty": 1.5, "unit": "g" },
         { "food": "scamorza", "qty": 120, "unit": "g", "label": { "it": "scamorza, per il cuore filante" } }
       ]
     },
@@ -58,7 +58,7 @@
     {
       "section": { "it": "Per la cottura" },
       "items": [
-        { "food": "olio-oliva-evo", "qty": 1, "unit": "cucchiaio", "label": { "it": "olio da nebulizzare" } }
+        { "food": "olio-oliva-evo", "qty": 14, "unit": "g", "label": { "it": "olio da nebulizzare" } }
       ]
     }
   ],
@@ -114,7 +114,7 @@
   "notes": [
     {
       "title": { "it": "Se si sfaldano" },
-      "text": { "it": "Aggiungi 1–2 cucchiai di pangrattato all'impasto, poco per volta. Le cause quasi sempre sono due: patate troppo acquose o tonno mal sgocciolato." }
+      "text": { "it": "Aggiungi 10-15 g di pangrattato all'impasto, poco per volta. Le cause quasi sempre sono due: patate troppo acquose o tonno mal sgocciolato." }
     },
     {
       "title": { "it": "Senza cuore filante" },

@@ -48,12 +48,11 @@
         {
           "food": "olio-oliva-evo",
           "qty": 8,
-          "unit": "g",
-          "label": { "it": "olio extravergine d'oliva (2 cucchiaini)" }
+          "unit": "g"
         },
         { "food": "vino-bianco", "qty": 40, "unit": "ml" },
         { "food": "panna-fresca", "qty": 100, "unit": "g" },
-        { "food": "prezzemolo", "qty": 1, "unit": "cucchiaio", "label": { "it": "prezzemolo tritato" } },
+        { "food": "prezzemolo", "qty": 4, "unit": "g", "label": { "it": "prezzemolo tritato" } },
         { "food": "grana-padano", "qty": 15, "unit": "g", "label": { "it": "grana padano grattugiato, per mantecare" } },
         { "food": "sale", "unit": "qb" },
         { "food": "pepe-nero", "unit": "qb" }

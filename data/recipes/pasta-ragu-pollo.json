@@ -90,10 +90,7 @@
         {
           "food": "olio-oliva-evo",
           "qty": 10,
-          "unit": "g",
-          "label": {
-            "it": "olio extravergine d'oliva (1 cucchiaio)"
-          }
+          "unit": "g"
         },
         {
           "food": "alloro",
@@ -178,7 +175,7 @@
         "it": "Alleggerire"
       },
       "text": {
-        "it": "Il pollo macinato è già magro. Se vuoi scendere ancora di grassi, riduci l'olio a mezzo cucchiaio e usa una padella antiaderente."
+        "it": "Il pollo macinato è già magro. Se vuoi scendere ancora di grassi, riduci l'olio a 5 g e usa una padella antiaderente."
       }
     }
   ]

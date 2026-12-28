@@ -49,8 +49,8 @@
         { "food": "olio-oliva-evo", "qty": 20, "unit": "g" },
         {
           "food": "lievito-istantaneo-salato",
-          "qty": 0.5,
-          "unit": "cucchiaino",
+          "qty": 2,
+          "unit": "g",
           "label": { "it": "lievito istantaneo per preparazioni salate" }
         },
         { "food": "sale", "unit": "qb", "label": { "it": "2 pizzichi" } }
@@ -83,7 +83,7 @@
     {
       "title": { "it": "In padella" },
       "text": {
-        "it": "Scalda una padella antiaderente e cuoci le pizzette 2-3 minuti per lato con il coperchio, finché la base non è dorata. Giratele, poi distribuisci su ognuna un cucchiaio di {{passata-pomodoro}}."
+        "it": "Scalda una padella antiaderente e cuoci le pizzette 2-3 minuti per lato con il coperchio, finché la base non è dorata. Giratele, poi distribuisci {{passata-pomodoro}} fra le pizzette, circa 30 ml ciascuna."
       },
       "timer": 180
     },

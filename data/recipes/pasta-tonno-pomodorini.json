@@ -80,10 +80,7 @@
         {
           "food": "olio-oliva-evo",
           "qty": 10,
-          "unit": "g",
-          "label": {
-            "it": "olio extravergine d'oliva (1 cucchiaio)"
-          }
+          "unit": "g"
         },
         {
           "food": "sale",
@@ -148,7 +145,7 @@
         "it": "Al naturale"
       },
       "text": {
-        "it": "Con il tonno al naturale scendi a circa **680 kcal** e 17 g di grassi, tenendo 53 g di proteine. Aggiungi mezzo cucchiaio d'olio a crudo per compensare il gusto."
+        "it": "Con il tonno al naturale scendi a circa **680 kcal** e 17 g di grassi, tenendo 53 g di proteine. Aggiungi 5 g d'olio a crudo per compensare il gusto."
       }
     }
   ]

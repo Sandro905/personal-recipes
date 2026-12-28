@@ -52,13 +52,13 @@
         },
         {
           "food": "paprika-affumicata",
-          "qty": 0.5,
-          "unit": "cucchiaino"
+          "qty": 1,
+          "unit": "g"
         },
         {
           "food": "paprika-dolce",
-          "qty": 0.5,
-          "unit": "cucchiaino"
+          "qty": 1,
+          "unit": "g"
         },
         {
           "food": "aglio",
@@ -68,10 +68,7 @@
         {
           "food": "olio-oliva-evo",
           "qty": 5,
-          "unit": "g",
-          "label": {
-            "it": "olio extravergine d'oliva (mezzo cucchiaio)"
-          }
+          "unit": "g"
         },
         {
           "food": "sale",
@@ -170,7 +167,7 @@
         "it": "Farne cinque in una volta"
       },
       "text": {
-        "it": "Porta le porzioni a **5** con il selettore qui sopra: cuoci tutti gli straccetti insieme, raffreddali completamente e congelali in porzioni. La sera il wrap si monta in cinque minuti.\nDue quantità non vanno moltiplicate: **l'olio** — un cucchiaio (10 g) basta per l'intera padella — e l'aglio, che a 5 spicchi diventa invadente: tre bastano."
+        "it": "Porta le porzioni a **5** con il selettore qui sopra: cuoci tutti gli straccetti insieme, raffreddali completamente e congelali in porzioni. La sera il wrap si monta in cinque minuti.\nDue quantità non vanno moltiplicate: **l'olio** — 10 g bastano per l'intera padella — e l'aglio, che a 5 spicchi diventa invadente: tre bastano."
       }
     },
     {
@@ -186,7 +183,7 @@
         "it": "Riscaldare gli straccetti"
       },
       "text": {
-        "it": "Dal freezer: microonde 2-3 minuti con un cucchiaio d'acqua sopra, altrimenti si asciugano."
+        "it": "Dal freezer: microonde 2-3 minuti con 15 ml d'acqua sopra, altrimenti si asciugano."
       }
     },
     {

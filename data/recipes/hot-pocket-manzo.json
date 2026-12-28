@@ -69,23 +69,23 @@
         },
         {
           "food": "paprika-affumicata",
-          "qty": 2,
-          "unit": "cucchiaino"
+          "qty": 4.5,
+          "unit": "g"
         },
         {
           "food": "paprika-dolce",
-          "qty": 2,
-          "unit": "cucchiaino"
+          "qty": 4.5,
+          "unit": "g"
         },
         {
           "food": "cumino",
-          "qty": 1,
-          "unit": "cucchiaino"
+          "qty": 2.5,
+          "unit": "g"
         },
         {
           "food": "aglio-polvere",
-          "qty": 1,
-          "unit": "cucchiaino"
+          "qty": 2.5,
+          "unit": "g"
         },
         {
           "food": "concentrato-pomodoro",
@@ -95,10 +95,7 @@
         {
           "food": "salsa-bbq-zero",
           "qty": 30,
-          "unit": "g",
-          "label": {
-            "it": "salsa BBQ zero (2 cucchiai)"
-          }
+          "unit": "g"
         }
       ]
     },

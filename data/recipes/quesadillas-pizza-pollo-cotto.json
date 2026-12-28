@@ -53,21 +53,18 @@
         },
         {
           "food": "sale",
-          "qty": 0.5,
-          "unit": "cucchiaino"
+          "qty": 3,
+          "unit": "g"
         },
         {
           "food": "paprika-affumicata",
-          "qty": 1,
-          "unit": "cucchiaino"
+          "qty": 2.5,
+          "unit": "g"
         },
         {
           "food": "olio-oliva-evo",
           "qty": 5,
-          "unit": "g",
-          "label": {
-            "it": "olio extravergine d'oliva (1 cucchiaino)"
-          }
+          "unit": "g"
         }
       ]
     },
@@ -102,8 +99,8 @@
         },
         {
           "food": "origano",
-          "qty": 1,
-          "unit": "cucchiaino"
+          "qty": 1.5,
+          "unit": "g"
         },
         {
           "food": "basilico",
@@ -152,7 +149,7 @@
         "it": "Cuocere il pollo"
       },
       "text": {
-        "it": "Condisci {{petto-pollo}} con ½ cucchiaino di sale, {{paprika-affumicata}} e {{olio-oliva-evo}}, mescolando bene. In una padella ampia a fuoco medio, con il coperchio, cuocilo circa 8 minuti per lato, finché non è cotto dentro. Sfilaccialo con due forchette."
+        "it": "Condisci {{petto-pollo}} con {{sale}}, {{paprika-affumicata}} e {{olio-oliva-evo}}, mescolando bene. In una padella ampia a fuoco medio, con il coperchio, cuocilo circa 8 minuti per lato, finché non è cotto dentro. Sfilaccialo con due forchette."
       },
       "timer": 960
     },

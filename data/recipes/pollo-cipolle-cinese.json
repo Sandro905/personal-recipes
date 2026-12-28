@@ -54,44 +54,44 @@
         },
         {
           "food": "sale",
-          "qty": 0.25,
-          "unit": "cucchiaino"
+          "qty": 1.5,
+          "unit": "g"
         },
         {
           "food": "pepe-nero",
-          "qty": 0.25,
-          "unit": "cucchiaino",
+          "qty": 0.5,
+          "unit": "g",
           "label": {
             "it": "pepe macinato"
           }
         },
         {
           "food": "salsa-soia",
-          "qty": 1,
-          "unit": "cucchiaio",
+          "qty": 17,
+          "unit": "g",
           "label": {
             "it": "salsa di soia chiara"
           }
         },
         {
           "food": "salsa-soia-scura",
-          "qty": 1,
-          "unit": "cucchiaio"
+          "qty": 18,
+          "unit": "g"
         },
         {
           "food": "salsa-ostrica",
-          "qty": 1,
-          "unit": "cucchiaio"
+          "qty": 19,
+          "unit": "g"
         },
         {
           "food": "amido-mais",
-          "qty": 1,
-          "unit": "cucchiaio"
+          "qty": 8.5,
+          "unit": "g"
         },
         {
           "food": "olio-semi",
-          "qty": 1,
-          "unit": "cucchiaio"
+          "qty": 14,
+          "unit": "g"
         }
       ]
     },
@@ -110,15 +110,15 @@
         },
         {
           "food": "sale",
-          "qty": 0.25,
-          "unit": "cucchiaino"
+          "qty": 1.5,
+          "unit": "g"
         },
         {
           "food": "olio-semi",
-          "qty": 5,
-          "unit": "cucchiaio",
+          "qty": 70,
+          "unit": "g",
           "note": {
-            "it": "un paio per il pollo, il resto per le cipolle"
+            "it": "circa 25 g per il pollo, il resto per le cipolle"
           }
         }
       ]
@@ -147,7 +147,7 @@
         "it": "Cuocere il pollo"
       },
       "text": {
-        "it": "Scalda bene la padella (o il wok) con un paio di cucchiai dell'olio. Stendi il pollo in un solo strato, lascialo dorare un minuto senza toccarlo, poi saltalo finché è cotto. Toglilo e tienilo da parte."
+        "it": "Scalda bene la padella (o il wok) con circa 25 g dell'olio. Stendi il pollo in un solo strato, lascialo dorare un minuto senza toccarlo, poi saltalo finché è cotto. Toglilo e tienilo da parte."
       },
       "timer": 300
     },
